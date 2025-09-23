@@ -3,10 +3,8 @@ import java.util.Scanner;
 public class App {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        Clientes gestor = new Clientes(); 
         Libros gestorLibros = new Libros();
         categoria gestorCategoria = new categoria();
-        compras nuevaCompra = new compras();
         TipoIdentidad gestorTipoIdentidad = new TipoIdentidad();
         int opcion;
         System.out.println("Bienvenido al sistema de gestión de clientes");
@@ -29,10 +27,10 @@ public class App {
 
             switch (opcion) {
                 case 1:
-                    gestor.aggcliente(); 
+
                     break;
                 case 2:
-                    gestor.mostrartodos(); 
+
                     break;
                 case 3:
                     gestorLibros.agregarLibro(scanner);
@@ -47,8 +45,6 @@ public class App {
                     gestorTipoIdentidad.mostrar_datos();
                     break;
                 case 7:
-                    nuevaCompra.ingresar_datos();
-                    nuevaCompra.mostrar_datos();
                     break;
                 case 8:
                     gestorCategoria.ingresar_datos();
