@@ -4,15 +4,13 @@ public class TipoIdentidad {
     private int id_tipo_identidad;
     private String descripcion;
 
-
     public TipoIdentidad() {
-        this.id_tipo_identidad = id_tipo_identidad;
-        this.descripcion = descripcion;
+        this.id_tipo_identidad = 0;
+        this.descripcion = "";
     }
 
-
     public int getId_tipo_identidad() {
-        return this.id_tipo_identidad;
+        return id_tipo_identidad;
     }
 
     public void setId_tipo_identidad(int id_tipo_identidad) {
@@ -20,7 +18,7 @@ public class TipoIdentidad {
     }
 
     public String getDescripcion() {
-        return this.descripcion;
+        return descripcion;
     }
 
     public void setDescripcion(String descripcion) {
@@ -30,16 +28,16 @@ public class TipoIdentidad {
     public void ingresar_datos() {
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("ingrese el numero de su tipo de identidad (pasaporte, cedula, N documento): ");
+        System.out.print("Ingrese el número de su tipo de identidad (1: Pasaporte, 2: Cédula, 3: Otro): ");
         id_tipo_identidad = sc.nextInt();
+        sc.nextLine(); // limpiar buffer
 
-        System.out.println("ingrese una descripcion de su identidad: ");
+        System.out.print("Ingrese una descripción de su identidad: ");
         descripcion = sc.nextLine();
     }
 
-
     public void mostrar_datos() {
-        System.out.println("Su tipo de id es: " + id_tipo_identidad);
-        System.out.println("Descripcion: " + descripcion);
-    } 
+        System.out.println("Tipo de identidad: " + id_tipo_identidad);
+        System.out.println("Descripción: " + descripcion);
+    }
 }
