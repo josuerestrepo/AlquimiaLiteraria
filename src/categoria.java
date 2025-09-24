@@ -10,7 +10,7 @@ public class categoria extends Entidad {
 
     @Override
     public void mostrarDatos() {
-        System.out.println("🗂️ ID Categoría: " + categoriaId);
-        System.out.println("📌 Nombre Categoría: " + nombreCategoria);
+        System.out.println(" ID Categoria: " + categoriaId);
+        System.out.println(" Nombre Categoría: " + nombreCategoria);
     }
 }

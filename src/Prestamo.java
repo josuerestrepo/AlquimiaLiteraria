@@ -8,7 +8,7 @@ class Prestamo extends Transaccion {
 
     @Override
     public void procesar() {
-        System.out.println("Procesando préstamo de $" + monto);
-        System.out.println("El cliente debe devolverlo en " + diasPlazo + " días.");
+        System.out.println("Procesando prestamo de $" + monto);
+        System.out.println("El cliente debe devolverlo en " + diasPlazo + " dias.");
     }
 }
