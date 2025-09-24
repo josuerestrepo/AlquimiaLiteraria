@@ -26,7 +26,7 @@ public class Cliente {
         System.out.println("Cliente:");
         System.out.println("  Nombre: " + nombre);
         System.out.println("  Identidad: " + identidad);
-        System.out.println("  Dirección: " + direccion);
-        System.out.println("  Teléfono: " + telefono);
+        System.out.println("  Direccion: " + direccion);
+        System.out.println("  Telefono: " + telefono);
     }
 }

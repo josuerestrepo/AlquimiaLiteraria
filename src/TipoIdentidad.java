@@ -25,6 +25,6 @@ public class TipoIdentidad {
 
     public void mostrar_datos() {
         System.out.println("Tipo de identidad: " + id_tipo_identidad);
-        System.out.println("Descripción: " + descripcion);
+        System.out.println("Descripcion: " + descripcion);
 }
 }

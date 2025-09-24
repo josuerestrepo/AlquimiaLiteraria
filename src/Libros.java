@@ -9,10 +9,36 @@ public class Libros extends Entidad {
         this.año = año;
     }
 
+
+    public String getTitulo() {
+        return this.titulo;
+    }
+
+    public void setTitulo(String titulo) {
+        this.titulo = titulo;
+    }
+
+    public String getAutor() {
+        return this.autor;
+    }
+
+    public void setAutor(String autor) {
+        this.autor = autor;
+    }
+
+    public String getAño() {
+        return this.año;
+    }
+
+    public void setAño(String año) {
+        this.año = año;
+    }
+
+
     @Override
     public void mostrarDatos() {
-        System.out.println("📚 Título: " + titulo);
-        System.out.println("✍️ Autor: " + autor);
-        System.out.println("📅 Año: " + año);
+        System.out.println(" Titulo: " + titulo);
+        System.out.println(" Autor: " + autor);
+        System.out.println(" Año: " + año);
     }
 }
