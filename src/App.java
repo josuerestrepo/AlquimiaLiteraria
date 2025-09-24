@@ -13,5 +13,14 @@ public class App {
         gestor.agregarEntidad(categoria2);
 
         gestor.mostrarTodo();
+        Registrable persona = new ReferenciaPersonal(
+            2,
+            "Documento nacional de identidad",
+            "María Gómez",
+            "3001234567"
+        );
+
+        System.out.println("Datos ingresados:");
+        persona.mostrar_datos();
     }
 }
